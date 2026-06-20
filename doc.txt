@@ -1,0 +1,34 @@
+ctx->window=gtk_window_new(GTK_WINDOW_TOPLEVEL);
+* gtk_window_nw permet de creer une nouvelle fenetre
+*GTK_WINWON_TOPLEVEL C'EST JUSTE LA PRECISION DU TYPE DE FENETRE A CREERER DANS CE CAS JUSTE UNE FENETRE NORMAL
+
+gtk_window_set_title(GTK_WINDOW(ctx->window),"nom ou titre de l'applicatuon);
+juste poure le titre de la fenetre 
+*GTK_WINDOW : un cast qui preciase que c'est un widget
+
+gtk_window_set_default_size(GTK_WINDOW(ctx->window), longeur' larger);
+preciser la taille du widget
+
+gtk_window_set_position(GTK_WINDOW(CTX->window), GTK_WIN_POS_CENTER);
+POUR CENTRER la fenetre
+
+gtk_fullscreen(GTK_WINDOW(window));
+pour mettre la fenetre en plein ecran
+
+gtk_window_set_decorated(GTK_WINDOW(window) false);
+pour effacer les bordure de la fenetre 
+
+gtk_window_set_keep_above(GTK_WINDOW(window), true);
+forcer la fenetre a rester au dessu des autre
+
+gtk_window_set_skip_taskbar_hint(GTK_WINDOW(window), true);
+gtk_window_set_skip_pager_hint(GTK_WINDOW(window), true);
+pour cache les barres de tache et le gestionnaire virtuel
+
+g_signal_connect(ctx->window, "delete-event", G_CALLBACK(gtk_false), NULL);
+bloque la fermeture viia alt+f4 ou controle+x  gtk_false retoure toujour null ce qui annule la fermeture
+
+GtkWidget *vbox= gtk_box_new(GTK_ORIANTATIO_HORIZONTAL, 10)
+cree une boite verticale  pour le widget enfant qui vont s'empile de haut en bas;
+la valeur 10 precise espacement en pixels entre les enfant;
+
